@@ -1,0 +1,9 @@
+dist/
+venv/
+obj*/
+out/
+*.dmp
+*.so
+*.tar.gz
+*.zip
+third_party/
